@@ -1,0 +1,108 @@
+ERROR - 2025-10-03 11:24:07 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\laragon\www\proyek-pln\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\laragon\www\proyek-pln\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), 'db_pln_aset', 3306, '', 0)
+#1 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\proyek-pln\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\proyek-pln\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\proyek-pln\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\laragon\www\proyek-pln\app\Controllers\GarduInduk.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\laragon\www\proyek-pln\system\CodeIgniter.php(933): App\Controllers\GarduInduk->index()
+#8 C:\laragon\www\proyek-pln\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GarduInduk))
+#9 C:\laragon\www\proyek-pln\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\proyek-pln\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\proyek-pln\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\proyek-pln\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\laragon\www\proyek-pln\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\proyek-pln\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\laragon\www\proyek-pln\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\laragon\www\proyek-pln\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\laragon\www\proyek-pln\app\Controllers\GarduInduk.php(18): CodeIgniter\BaseModel->findAll()
+#6 C:\laragon\www\proyek-pln\system\CodeIgniter.php(933): App\Controllers\GarduInduk->index()
+#7 C:\laragon\www\proyek-pln\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GarduInduk))
+#8 C:\laragon\www\proyek-pln\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\proyek-pln\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\proyek-pln\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\laragon\www\proyek-pln\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-10-03 11:24:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: garduinduk]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tb_gi`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\GarduInduk.php(18): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\GarduInduk->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\GarduInduk))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-10-03 11:27:48 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'db_pln_aset' in C:\laragon\www\proyek-pln\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\laragon\www\proyek-pln\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_pln_aset', 3306, '', 0)
+#1 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\laragon\www\proyek-pln\app\Controllers\DbTest.php(19): CodeIgniter\Database\BaseConnection->tableExists('tb_gi')
+#6 C:\laragon\www\proyek-pln\system\CodeIgniter.php(933): App\Controllers\DbTest->index()
+#7 C:\laragon\www\proyek-pln\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DbTest))
+#8 C:\laragon\www\proyek-pln\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\proyek-pln\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\proyek-pln\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\laragon\www\proyek-pln\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'db_pln_aset' in C:\laragon\www\proyek-pln\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\laragon\www\proyek-pln\app\Controllers\DbTest.php(19): CodeIgniter\Database\BaseConnection->tableExists('tb_gi')
+#5 C:\laragon\www\proyek-pln\system\CodeIgniter.php(933): App\Controllers\DbTest->index()
+#6 C:\laragon\www\proyek-pln\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DbTest))
+#7 C:\laragon\www\proyek-pln\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\laragon\www\proyek-pln\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\laragon\www\proyek-pln\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\laragon\www\proyek-pln\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-10-03 13:31:19 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'db_pln_aset' in C:\laragon\www\proyek-pln\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\laragon\www\proyek-pln\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'db_pln_aset', 3306, '', 0)
+#1 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\laragon\www\proyek-pln\app\Controllers\DbTest.php(19): CodeIgniter\Database\BaseConnection->tableExists('tb_gi')
+#6 C:\laragon\www\proyek-pln\system\CodeIgniter.php(933): App\Controllers\DbTest->index()
+#7 C:\laragon\www\proyek-pln\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DbTest))
+#8 C:\laragon\www\proyek-pln\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\laragon\www\proyek-pln\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\laragon\www\proyek-pln\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\laragon\www\proyek-pln\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'db_pln_aset' in C:\laragon\www\proyek-pln\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\laragon\www\proyek-pln\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\laragon\www\proyek-pln\app\Controllers\DbTest.php(19): CodeIgniter\Database\BaseConnection->tableExists('tb_gi')
+#5 C:\laragon\www\proyek-pln\system\CodeIgniter.php(933): App\Controllers\DbTest->index()
+#6 C:\laragon\www\proyek-pln\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DbTest))
+#7 C:\laragon\www\proyek-pln\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\laragon\www\proyek-pln\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\laragon\www\proyek-pln\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\laragon\www\proyek-pln\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
